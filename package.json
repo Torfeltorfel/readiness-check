@@ -1,0 +1,23 @@
+{
+  "name": "readiness-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scores how healthy and agent-ready a codebase is, entirely on your machine.",
+  "bin": {
+    "readiness-check": "./src/cli.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "score": "node src/cli.ts",
+    "calibrate": "node src/calibrate.ts",
+    "test": "node --test 'test/**/*.test.ts'",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,3719 @@
+{
+  "fallbackWeight": 8,
+  "errorFloor": 18,
+  "errorAdd": 3.41,
+  "repeatGrowth": 0.31,
+  "combineExponent": 2.27,
+  "spreadBonus": 6.36,
+  "sizeSlope": 0.34,
+  "minFiles": 60,
+  "referenceFiles": 244,
+  "labels": [
+    {
+      "min": 85,
+      "label": "Great"
+    },
+    {
+      "min": 50,
+      "label": "Needs work"
+    },
+    {
+      "min": 0,
+      "label": "Critical"
+    }
+  ],
+  "ruleCosts": {
+    "react-doctor/active-static-asset": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/activity-wraps-effect-heavy-subtree": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/advanced-event-handler-refs": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/agent-tool-capability-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/alt-text": {
+      "severity": "error",
+      "cost": 33
+    },
+    "react-doctor/anchor-ambiguous-text": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/anchor-has-content": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/anchor-is-valid": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/anchor-target-exists": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/aria-activedescendant-has-tabindex": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/aria-braille-equivalent": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/aria-props": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/aria-proptypes": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/aria-role": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/aria-unsupported-elements": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/artifact-baas-authority-surface": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/artifact-env-leak": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/artifact-secret-leak": {
+      "severity": "error",
+      "cost": 58
+    },
+    "react-doctor/async-await-in-loop": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/async-defer-await": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/async-parallel": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/auth-token-in-web-storage": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/autocomplete-valid": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/base-ui-dialog-popup-requires-title": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/base-ui-field-requires-label": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/base-ui-tabs-tab-requires-list": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/build-pipeline-secret-boundary": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/button-has-type": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/checked-requires-onchange-or-readonly": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/circular-dependency": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/class-component-missing-component-will-unmount-teardown": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/click-events-have-key-events": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/clickjacking-redirect-risk": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/client-localstorage-no-version": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/client-passive-event-listeners": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/command-execution-input-risk": {
+      "severity": "error",
+      "cost": 58
+    },
+    "react-doctor/context-provider-value-from-unmemoized-local-literal": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/control-has-associated-label": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/cors-cookie-trust-risk": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/dangerous-html-sink": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/data-table-requires-accessible-name": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/debounce-no-cleanup": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/design-no-em-dash-in-jsx-text": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/design-no-redundant-padding-axes": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/design-no-redundant-size-axes": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/design-no-space-on-flex-children": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/design-no-three-period-ellipsis": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/design-no-vague-button-label": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/details-requires-summary": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/dialog-has-accessible-name": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/display-name": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/duplicate-jsx-subtree": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/effect-listener-cleanup-mismatch": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/effect-listener-cleanup-reference-mismatch": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/effect-needs-cleanup": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-doctor/effect-observer-needs-disconnect": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/effect-raf-loop-needs-cancel": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/effect-remove-listener-inline-handler": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/empty-table-header": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/exhaustive-deps": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/expo-no-non-inlined-env": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/fieldset-requires-legend": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/firebase-client-owned-authz-field": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/firebase-permissive-rules": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/firebase-query-filter-as-auth": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/forbid-component-props": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/forbid-dom-props": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/forbid-elements": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/form-control-requires-name": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/forward-ref-uses-ref": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/forwarded-set-state-in-effect": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/git-provider-url-injection-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/heading-has-content": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/hook-import-rename-loses-use-prefix": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/hook-use-state": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/hooks-no-nan-in-deps": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/html-has-lang": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/html-label-has-single-control": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/html-no-invalid-paragraph-child": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/html-no-invalid-table-nesting": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/html-no-nested-form": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/html-no-nested-interactive": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/html-xml-lang-mismatch": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/iframe-has-title": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/iframe-missing-sandbox": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/iframe-title-unique": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/img-redundant-alt": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/import-metadata-execution-risk": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/ink-ctrl-c-handler-requires-exit-option": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-newline-inside-text": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-bare-process-exit": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-direct-raw-mode": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-dom-host-elements": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-dom-router": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-focus-in-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-layout-inside-text": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-live-hooks-in-render-to-string": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-measure-element-in-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-multiple-static": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/ink-no-raw-text": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-no-repeated-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-prefer-use-animation": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/ink-prefer-use-paste": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/ink-static-is-append-only": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/ink-static-requires-key": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-suspense-requires-concurrent": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-use-reactive-window-size": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/ink-use-string-width-for-cursor": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/ink-use-suspend-terminal": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/ink-valid-aria-semantics": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/insecure-crypto-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/insecure-session-cookie": {
+      "severity": "warning",
+      "cost": 16
+    },
+    "react-doctor/interactive-supports-focus": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/jotai-derived-atom-returns-fresh-object": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/jotai-select-atom-in-render-body": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-doctor/jotai-tq-use-raw-query-atom": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/js-async-reduce-without-awaited-acc": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-batch-dom-css": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-cache-property-access": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-cache-storage": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-combine-iterations": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-early-exit": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-flatmap-filter": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-hoist-intl": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-hoist-regexp": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-index-maps": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/js-length-check-first": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-min-max-loop": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/js-set-map-lookups": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/js-tosorted-immutable": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-boolean-value": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-curly-brace-presence": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-filename-extension": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-fragments": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-handler-names": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-key": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-doctor/jsx-max-depth": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-no-comment-textnodes": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/jsx-no-constructed-context-values": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/jsx-no-duplicate-props": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-doctor/jsx-no-jsx-as-prop": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-no-new-array-as-prop": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-no-new-function-as-prop": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-no-new-object-as-prop": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-no-script-url": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-doctor/jsx-no-target-blank": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/jsx-no-undef": {
+      "severity": "error",
+      "cost": 41
+    },
+    "react-doctor/jsx-no-useless-fragment": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-numeric-and-leaked-render": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/jsx-pascal-case": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jsx-props-no-spread-multi": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/jsx-props-no-spreading": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/jwt-insecure-verification": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/key-lifecycle-risk": {
+      "severity": "error",
+      "cost": 58
+    },
+    "react-doctor/label-has-associated-control": {
+      "severity": "warning",
+      "cost": 11
+    },
+    "react-doctor/lang": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/loading-action-preserves-trigger": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/local-rpc-native-bridge-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/mcp-tool-capability-risk": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/mdx-ssr-execution-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/media-has-caption": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/mobx-no-make-auto-observable-in-inheritance": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/mobx-no-observer-wrapped-memo": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/mobx-reaction-disposer-discarded": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/motion-animate-presence-must-outlive-child": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/motion-animate-presence-requires-key": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/motion-animate-presence-wait-single-child": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/motion-create-in-render": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/motion-drag-axis-constraint-mismatch": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/motion-imperative-animation-in-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/motion-keyframe-times-mismatch": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/motion-layout-on-inline-element": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/motion-unstable-layout-id-in-iteration": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/motion-use-transform-range-length": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/motion-value-constructor-in-render": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/motion-value-subscription-in-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/mouse-events-have-key-events": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/nextjs-async-client-component": {
+      "severity": "error",
+      "cost": 22
+    },
+    "react-doctor/nextjs-async-dynamic-api-not-awaited": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/nextjs-error-boundary-missing-use-client": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/nextjs-global-error-missing-html-body": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/nextjs-image-missing-sizes": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/nextjs-inline-script-missing-id": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/nextjs-metadata-url-consistency": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/nextjs-missing-metadata": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/nextjs-no-a-element": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/nextjs-no-client-fetch-for-server-data": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/nextjs-no-client-side-redirect": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/nextjs-no-css-link": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/nextjs-no-default-export-in-route-handler": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/nextjs-no-edge-og-runtime": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/nextjs-no-font-link": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/nextjs-no-google-analytics-script": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/nextjs-no-head-import": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/nextjs-no-img-element": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/nextjs-no-native-script": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/nextjs-no-polyfill-script": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/nextjs-no-redirect-in-try-catch": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/nextjs-no-script-in-head": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/nextjs-no-side-effect-in-get-handler": {
+      "severity": "error",
+      "cost": 58
+    },
+    "react-doctor/nextjs-no-use-search-params-without-suspense": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/nextjs-no-vercel-og-import": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-access-key": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-adjust-state-on-prop-change": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-all-caps-body-text": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-arbitrary-px-font-size": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-aria-hidden-on-body": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-aria-hidden-on-focusable": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-aria-invalid-without-description": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-arithmetic-on-optional-chained-operand": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-array-find-result-member-access-without-guard": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-array-index-as-key": {
+      "severity": "warning",
+      "cost": 13
+    },
+    "react-doctor/no-array-index-deref-without-bounds-or-empty-guard": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-array-index-key": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-assertive-status": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-async-effect-callback": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-async-event-handler-without-reentry-guard": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-auto-scrolling-content": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-autofocus": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-autoplay-without-muted": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-barrel-import": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-blocked-paste": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-boolean-toggle-without-functional-update": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-broken-image-source": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-call-component-as-function": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-cascading-set-state": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-chain-state-updates": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-children-prop": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-clipped-overlay": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-clone-element": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-collapse-request-error-to-empty-state": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-collapsed-literal-or-chain-as-value": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-common-root-font": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-conflicting-spring-options": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-controlled-input-value-without-state-update": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-controlled-selection-focus-effect": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-cramped-container-padding": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-create-context-in-render": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-doctor/no-create-object-url-in-render": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-create-object-url-without-revoke": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-create-ref-in-function-component": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-create-store-in-render": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-doctor/no-crushed-letter-spacing": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-danger": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-danger-with-children": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-doctor/no-dark-mode-glow": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/no-decorative-blur-orb": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-decorative-grid-background": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-decorative-pulse": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-decorative-radial-spotlight": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-default-props": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/no-default-purple-page-gradient": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-default-warm-page-surface": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-deprecated-keyboard-event-keycode-which": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-deprecated-tailwind-class": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-derived-state": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/no-derived-state-effect": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-derived-useState": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-did-mount-set-state": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-did-update-set-state": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-direct-mutation-state": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-direct-state-mutation": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/no-disabled-zoom": {
+      "severity": "error",
+      "cost": 33
+    },
+    "react-doctor/no-distracting-elements": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-document-start-view-transition": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-document-write": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-duplicate-static-id-reference": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-dynamic-import-path": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-dynamic-tailwind-class-fragment": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-eager-new-in-use-state-initializer": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-ease-in-motion": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-effect-chain": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-effect-event-handler": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-effect-event-in-deps": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-doctor/no-effect-with-fresh-deps": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-doctor/no-effect-wrapper-discards-callback-cleanup-return": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-emoji-heading-decoration": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-empty-card-shell": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-enter-submit-without-ime-composition-guard": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-eval": {
+      "severity": "error",
+      "cost": 58
+    },
+    "react-doctor/no-event-handler": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-event-trigger-state": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-excessive-card-surfaces": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-excessive-centered-copy": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-excessive-font-families": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-excessive-motion-stagger": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-excessive-pill-treatment": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-fake-browser-chrome": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-fetch-in-effect": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-fetch-response-used-without-status-check": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-fill-map-element-as-key": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-find-dom-node": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-fixed-inside-transformed-ancestor": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-flat-page-type-scale": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-floating-then-in-jsx-handler": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-flush-sync": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-focus-in-animation-completion-handler": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-focusable-content-in-aria-hidden": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-focusable-content-in-role-text": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-full-lodash-import": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-full-viewport-centered-hero": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-full-viewport-width": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-generic-handler-names": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-generic-marketing-copy": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-generic-purple-blue-icon-gradient": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-giant-component": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/no-global-css-variable-animation": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-gradient-text": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/no-gray-on-colored-background": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-hairline-border-wide-shadow": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-hero-eyebrow-chip": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-high-complexity-react-function": {
+      "severity": "warning",
+      "cost": 7
+    },
+    "react-doctor/no-hover-only-reveal": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-hydration-branch-on-browser-global": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-doctor/no-icon-tile-heading-stack": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-image-hover-transform": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-img-lazy-with-high-fetchpriority": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-img-without-dimensions": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-impure-call-at-module-scope": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-impure-state-updater": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-indeterminate-attribute": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-inert-pointer-affordance": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-inert-sticky-position": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-initialize-state": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-inline-bounce-easing": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-inline-exhaustive-style": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-inline-hoc-on-component": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-inline-prop-on-memo-component": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-interactive-element-to-noninteractive-role": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-invalid-progress-range": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-invisible-focus-control": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-is-mounted": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-italic-serif-display-heading": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-json-parse-stringify-clone": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-jsx-element-type": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-justified-text": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-large-animated-blur": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-layout-property-animation": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-layout-shifting-interaction-state": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-layout-transition-inline": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-legacy-class-lifecycles": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-doctor/no-legacy-context-api": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-doctor/no-loading-flag-reset-outside-finally": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-locale-format-in-render": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-long-transition-duration": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-low-contrast-inline-style": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-manufactured-contrast-copy": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-many-boolean-props": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-match-media-in-state-initializer": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-mirror-prop-effect": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-mixed-animation-owners": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-mixed-icon-libraries": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-mixed-srcset-descriptors": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-moment": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-monotonous-page-spacing": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-multi-comp": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-multi-component-file": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-multiple-main-landmarks": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-multiple-unlabeled-navigation-landmarks": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-mutable-in-deps": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-mutate-queried-dom-node-in-component": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-mutate-then-set-or-return-same-reference": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-mutating-array-method-on-prop-or-hook-result": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-mutating-reducer-state": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-doctor/no-namespace": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-nested-card-surface": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-nested-component-definition": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-non-literal-selector-query-without-try-catch": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-non-null-assertion-on-maybe-undefined-result": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-nondeterministic-id-value-in-render-body": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-noninteractive-element-interactions": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-noninteractive-element-to-interactive-role": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-noninteractive-tabindex": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-nonresizable-textarea": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-nullish-coalescing-arithmetic-precedence": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-numbered-section-markers": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-object-keys-values-entries-on-maybe-undefined": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-object-or-array-coerced-to-string-in-template-literal": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-outline-none": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/no-overloaded-hover-state": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-oversized-long-heading": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-overwide-text-measure": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-pass-data-to-parent": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-pass-live-state-to-parent": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-passive-request-owner-ref": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-path-prefix-containment": {
+      "severity": "warning",
+      "cost": 16
+    },
+    "react-doctor/no-permanent-will-change": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-pill-navigation-count": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-placeholder-only-field": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-placeholder-persona-copy": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-pointer-disabled-enabled-control": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-polymorphic-children": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-predicate-function-reference-in-boolean-position": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-presentation-role-conflict": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-prevent-default": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-promise-then-side-effect-in-effect-without-catch": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-prop-callback-in-effect": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-prop-callback-in-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-prop-types": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-pulsing-status-dot": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-pure-black-background": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/no-pure-black-shadow": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-radial-halo": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-random-key": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-doctor/no-react-children": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-react-dom-deprecated-apis": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-react19-deprecated-apis": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/no-reduced-motion-content-removal": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-redundant-display-class": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-redundant-roles": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-redundant-should-component-update": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-redundant-title-tooltip": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-ref-callback-cleanup-before-react-19": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-ref-current-in-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-render-in-render": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-render-prop-children": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-render-return-value": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-repeated-container-text": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-repeated-emoji-tiles": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-repeated-glass-surfaces": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-repeated-hover-scale": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-repeated-kicker-labels": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-repeated-placeholder-navigation": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-repeated-section-shells": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-repeating-gradient-decoration": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-reset-all-state-on-prop-change": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-responsive-hidden-accessible-name": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-scale-from-zero": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-secrets-in-client-code": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/no-self-updating-effect": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-server-side-image-map": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-set-state": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-set-state-after-await-in-effect": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-set-state-in-render": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/no-shape-assembled-illustration": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-side-effect-in-state-updater-function": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-side-tab-border": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/no-skipped-heading-level": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-small-form-control-text": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-smooth-scroll-without-reduced-motion": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-spread-accumulator-in-reduce": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-spread-props-over-defaults-clobbers-with-undefined": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-srcset-without-sizes": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-stale-timer-ref": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-static-element-interactions": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-static-motion-config-never": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-string-false-on-boolean-attribute": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-string-refs": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-svg-currentcolor-with-fill-class": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-symmetric-text-button-padding": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-sync-xhr": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-tailwind-layout-transition": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-this-in-sfc": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-tight-all-caps-heading": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-tight-body-leading": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-tight-display-tracking": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-tiny-text": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/no-tiny-uppercase-tracked-label": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-transition-all": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-transitioned-composite-widget-state": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-transitioned-focus-ring": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-unbounded-animation-frame-loop": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-uncontrolled-input": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-undeferred-third-party": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-undersized-icon-button": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-unescaped-dynamic-string-in-regexp": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-unescaped-entities": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-ungated-tailwind-animation": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-unguarded-browser-global-at-module-scope": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-unguarded-browser-global-in-render-or-hook-init": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/no-unguarded-numeric-input-parse": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-unguarded-throwing-parse-call": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-uniform-feature-card-grid": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-uninformative-aria-label": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/no-unknown-property": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/no-unowned-async-error-clear": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-unsafe": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-unsafe-json-parse": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-unstable-nested-components": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-unthrottled-scroll-mutation": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-uppercase-mono-label": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-uppercase-tracked-navigation-label": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/no-usememo-simple-expression": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-whole-object-default-losing-per-key-defaults": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-whole-object-dep-with-member-reads": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/no-wide-letter-spacing": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/no-will-update-set-state": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/no-z-index-9999": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/nosql-injection-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/only-export-components": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/package-metadata-secret": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/path-traversal-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/plugin-update-trust-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/pointer-capture-needs-cancel-handler": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/postmessage-origin-risk": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/preact-no-children-length": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/preact-no-react-hooks-import": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/preact-no-render-arguments": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/preact-prefer-ondblclick": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/preact-prefer-oninput": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/prefer-dvh-over-vh": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/prefer-dynamic-import": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/prefer-es6-class": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/prefer-explicit-variants": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/prefer-function-component": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/prefer-html-dialog": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/prefer-module-scope-pure-function": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/prefer-module-scope-static-value": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/prefer-motion-transform-property": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/prefer-stable-empty-fallback": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/prefer-tabular-numeric-data": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/prefer-tag-over-role": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/prefer-truncate-shorthand": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/prefer-use-effect-event": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/prefer-use-sync-external-store": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/prefer-useReducer": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/public-debug-artifact": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/public-env-secret-name": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/query-destructure-result": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/query-floating-mutate-async": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/query-mutation-missing-invalidation": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/query-no-mutation-in-effect-as-read": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/query-no-query-in-effect": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/query-no-rest-destructuring": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/query-no-usequery-for-mutation": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/query-no-void-query-fn": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/query-stable-query-client": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/r3f-cap-device-pixel-ratio": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-limit-shadowed-point-lights": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-advancing-clock-in-use-frame": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-allocation-in-pointer-move": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-async-use-frame": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-clone-in-use-frame": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-compile-in-use-frame": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-no-deep-use-three-selector": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-dispose-loader-cache": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-duplicate-primitive-object": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-extend-in-render": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-extend-three-namespace": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-fresh-portal-container": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-fresh-use-three-selector": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-ignored-basic-material-properties": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-ignored-linewidth": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-imperative-attach-of-managed-ref": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-no-inline-primitive-object": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-inline-resource-prop": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-internal-imports": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-manual-canvas-resize": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-mutate-loader-cache": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-mutate-uniform-prop-source-in-use-frame": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-no-mutating-pointer-event-data": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-new-in-use-frame": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-normalized-float-buffer-attribute": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-null-loader-input": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-object-pointer-capture": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-no-recursive-raf-with-use-frame": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-shader-configuration-mutation-in-use-frame": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-no-shadows-on-unsupported-light": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-no-state-in-pointer-move": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-state-in-use-frame": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-sync-readback-in-use-frame": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-unstable-args": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-no-use-frame-dependency-array": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-prefer-gpu-instanced-animation": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-prefer-gpu-position-animation": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-prefer-instanced-mesh": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-prefer-use-loader": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-require-animation-mixer-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-require-data-texture-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-require-dynamic-buffer-usage": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-require-environment-for-metal": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-require-frame-delta": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-require-global-effect-cleanup": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-require-instanced-buffer-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-require-lighting-for-pbr": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-require-lit-material-normals": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-require-owned-texture-cleanup": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/r3f-require-position-buffer-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-require-projection-matrix-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-require-render-target-reset": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-require-render-with-positive-priority": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-require-root-unmount": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-require-shadows-enabled": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-require-transparent-for-opacity": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-require-uv-for-texture-map": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-texture-repeat-requires-wrapping": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-valid-buffer-attribute-array-length": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-valid-buffer-attribute-item-size": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-valid-fog-parameters": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-valid-material-opacity": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-valid-orthographic-camera": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-valid-pbr-material-properties": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-valid-perspective-camera": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-valid-physical-material-properties": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-valid-raycaster-range": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-valid-shadow-map-size": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-valid-spot-light-properties": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-valid-texture-color-space": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-webgpu-canvas-prop-compatibility": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-webgpu-no-gl-state": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-webgpu-no-high-precision-instancing": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-webgpu-no-js-uniform-branch": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/r3f-webgpu-no-legacy-effect-composer": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-webgpu-no-legacy-material-api": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-webgpu-no-unregistered-pipeline-pass": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/r3f-webgpu-require-async-init": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/radio-input-missing-name": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/radix-dialog-content-requires-title": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/radix-tabs-trigger-requires-list": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/raw-sql-injection-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/react-aria-dialog-requires-heading": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/react-compiler-no-manual-memoization": {
+      "severity": "warning",
+      "cost": 2
+    },
+    "react-doctor/react-in-jsx-scope": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/react-markdown-unsanitized-raw-html": {
+      "severity": "warning",
+      "cost": 16
+    },
+    "react-doctor/react-router-csp-nonce-consistency": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/react-router-descendant-routes-require-splat": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-guard-aborted-handle-error": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/react-router-internal-route-anchor": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/react-router-loader-fetch-forwards-signal": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/react-router-loader-parallel-fetch": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/react-router-nested-route-requires-outlet": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-catch-middleware-next": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/react-router-no-client-module-in-server-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-duplicate-route-id": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-empty-leaf-route": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/react-router-no-invalid-absolute-child-path": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-invalid-lazy-route-properties": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-invalid-splat-path": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-loader-request-body": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-middleware-response-body-consumption": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/react-router-no-multiple-blockers": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-multiple-middleware-next": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-multiple-set-search-params-in-tick": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/react-router-no-navigate-in-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-nested-router": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-redirect-in-try-catch": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-route-module-environment-suffix": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-router-in-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-session-mutation-in-loader": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-static-cookie-expires": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-unsynchronized-search-params-mutation": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-no-use-loader-data-in-error-ui": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-prefer-route-lazy": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/react-router-require-root-error-boundary": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-resource-link-requires-reload": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-return-navigation-promise-in-transition": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/react-router-server-middleware-return-response": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-session-mutation-requires-commit": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-v8-no-meta-data-field": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-v8-no-react-router-dom-import": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-v8-no-removed-future-flags": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/react-router-valid-route-object": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/redux-useselector-inline-derivation": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/redux-useselector-returns-new-collection": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/remotion-calculate-metadata-fetch-signal": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/remotion-deterministic-randomness": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/remotion-no-css-animation": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/remotion-no-css-transition": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/remotion-no-css-url-assets": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/remotion-no-module-scope-delay-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/remotion-no-native-media-elements": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/remotion-no-next-image": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/remotion-stable-delay-render-handle": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/rendering-animate-svg-wrapper": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/rendering-conditional-render": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/rendering-hoist-jsx": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rendering-hydration-mismatch-time": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-doctor/rendering-hydration-no-flicker": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rendering-script-defer-async": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rendering-svg-precision": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rendering-usetransition-loading": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/repository-secret-file": {
+      "severity": "error",
+      "cost": 58
+    },
+    "react-doctor/request-body-mass-assignment": {
+      "severity": "warning",
+      "cost": 16
+    },
+    "react-doctor/require-autoplay-video-poster": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/require-render-return": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-doctor/require-scale-reveal-transform-origin": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/rerender-defer-reads-hook": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rerender-dependencies": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-doctor/rerender-derived-state-from-hook": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rerender-functional-setstate": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/rerender-lazy-ref-init": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rerender-lazy-state-init": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rerender-memo-before-early-return": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rerender-memo-with-default-value": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rerender-state-only-in-handlers": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rerender-transitions-scroll": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-animate-layout-property": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-animation-reaction-as-derived": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-bottom-sheet-no-ignored-scroll-prop": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/rn-bottom-sheet-no-state-in-on-animate": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/rn-bottom-sheet-prefer-native": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-bottom-sheet-use-integrated-scrollable": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/rn-detox-missing-await": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-list-callback-per-row": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-list-data-mapped": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-list-missing-estimated-item-size": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-list-recyclable-without-types": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-no-deep-imports": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-no-deprecated-modules": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/rn-no-dimensions-get": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/rn-no-falsy-and-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/rn-no-image-children": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/rn-no-inline-flatlist-renderitem": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-no-inline-object-in-list-item": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-no-legacy-expo-packages": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/rn-no-legacy-shadow-styles": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-no-non-native-navigator": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-no-panresponder": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-no-raw-text": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/rn-no-renderitem-key": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-no-scroll-state": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/rn-no-scrollview-mapped-list": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/rn-no-set-native-props": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-no-single-element-style-array": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-platform-shaking-use-direct-import": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/rn-prefer-content-inset-adjustment": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-prefer-expo-image": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-prefer-pressable": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-prefer-pressable-over-gesture-detector": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-prefer-reanimated": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-pressable-shared-value-mutation": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-reanimated-4-no-legacy-spring-thresholds": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/rn-reanimated-4-no-removed-api": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/rn-reanimated-4-use-worklets-scheduler": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/rn-scrollview-dynamic-padding": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-scrollview-flex-in-content-container": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/rn-style-prefer-boxshadow": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/role-button-requires-complete-keyboard-activation": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/role-has-required-aria-props": {
+      "severity": "error",
+      "cost": 33
+    },
+    "react-doctor/role-supports-aria-props": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/rules-of-hooks": {
+      "severity": "error",
+      "cost": 41
+    },
+    "react-doctor/scope": {
+      "severity": "warning",
+      "cost": 4
+    },
+    "react-doctor/secret-in-fallback": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/self-closing-comp": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/server-after-nonblocking": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/server-auth-actions": {
+      "severity": "error",
+      "cost": 28
+    },
+    "react-doctor/server-cache-with-object-literal": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/server-dedup-props": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/server-fetch-without-revalidate": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/server-hoist-static-io": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/server-no-mutable-module-state": {
+      "severity": "error",
+      "cost": 20
+    },
+    "react-doctor/server-sequential-independent-await": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/shadcn-command-item-state-variant-requires-value": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/shadcn-dialog-content-requires-title": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/shadcn-form-item-requires-label": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/shadcn-icon-button-requires-label": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/shadcn-input-group-no-raw-controls": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/shadcn-tabs-trigger-requires-list": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/state-in-constructor": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/style-prop-object": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/styled-components-duplicate-css-property-in-block": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/styled-components-non-transient-custom-prop-on-intrinsic-element": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/supabase-client-owned-authz-field": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/supabase-rls-policy-risk": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/supabase-table-missing-rls": {
+      "severity": "error",
+      "cost": 51
+    },
+    "react-doctor/svg-filter-clickjacking-risk": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/tabindex-no-positive": {
+      "severity": "warning",
+      "cost": 12
+    },
+    "react-doctor/tanstack-form-on-submit-requires-prevent-default": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/tanstack-start-get-mutation": {
+      "severity": "warning",
+      "cost": 22
+    },
+    "react-doctor/tanstack-start-loader-parallel-fetch": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/tanstack-start-missing-head-content": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/tanstack-start-missing-scripts": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/tanstack-start-no-anchor-element": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/tanstack-start-no-direct-fetch-in-loader": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/tanstack-start-no-dynamic-server-fn-import": {
+      "severity": "error",
+      "cost": 22
+    },
+    "react-doctor/tanstack-start-no-navigate-in-render": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/tanstack-start-no-secrets-in-loader": {
+      "severity": "error",
+      "cost": 58
+    },
+    "react-doctor/tanstack-start-no-use-server-in-handler": {
+      "severity": "error",
+      "cost": 22
+    },
+    "react-doctor/tanstack-start-no-useeffect-fetch": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/tanstack-start-redirect-in-try-catch": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/tanstack-start-route-property-order": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/tanstack-start-server-fn-method-order": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/tanstack-start-server-fn-validate-input": {
+      "severity": "warning",
+      "cost": 9
+    },
+    "react-doctor/tanstack-table-no-unstable-data-or-columns": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/tanstack-virtual-measure-element-requires-data-index": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/tenant-static-proxy-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/three-cap-device-pixel-ratio": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-effect-composer-output-pass-last": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-effect-composer-require-size-on-resize": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-gpu-computation-handle-init-error": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-gpu-computation-require-init-before-compute": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-gpu-computation-valid-variable-name": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-limit-shadowed-point-lights": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-no-allocation-in-pointer-move": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-no-async-animation-loop": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-no-clone-in-animation-loop": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-no-compile-in-animation-loop": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-no-ignored-basic-material-properties": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-no-ignored-linewidth": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-no-material-recompile-in-animation-loop": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-no-new-in-animation-loop": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-no-normalized-float-buffer-attribute": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-no-object-construction-in-render": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-no-redundant-uniforms-need-update": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-no-shader-configuration-mutation-in-animation-loop": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-no-shadows-on-unsupported-light": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-no-state-in-animation-loop": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-no-state-in-pointer-move": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-no-sync-readback-in-animation-loop": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-no-unconditional-renderer-resize-in-animation-loop": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-on-before-compile-require-program-cache-key": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-prefer-gpu-instanced-animation": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-prefer-gpu-position-animation": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-prefer-instanced-mesh": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-prefer-set-animation-loop": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-raw-shader-require-fragment-float-precision": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-raw-shader-require-glsl3-version": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-animation-mixer-cleanup": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-animation-mixer-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-camera-aspect-on-resize": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-controls-cleanup": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-controls-update": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-data-texture-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-dynamic-buffer-usage": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-require-environment-for-metal": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-frame-delta": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-gpu-computation-cleanup": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-instanced-buffer-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-ktx2-detect-support": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-lighting-for-pbr": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-lit-material-normals": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-loader-error-handling": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-owned-geometry-cleanup": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-require-owned-material-cleanup": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-require-owned-texture-cleanup": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-require-position-buffer-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-postprocessing-cleanup": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-projection-matrix-update": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-render-in-animation-loop": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-render-target-cleanup": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-render-target-reset": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-renderer-cleanup": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-renderer-dom-attachment": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-renderer-size": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-shadows-enabled": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-texture-update-after-wrapping-change": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-transparent-for-opacity": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-require-uv-for-texture-map": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-require-worker-loader-cleanup": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-shader-no-constant-out-of-bounds-index": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-no-derivatives-in-nonuniform-flow": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-no-glsl1-syntax-with-glsl3": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-no-invalid-clamp-bounds": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-no-invalid-constant-bit-operations": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-no-invalid-constant-math": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-no-invalid-smoothstep-edges": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-no-inverse-of-uniform": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-shader-no-redeclared-builtins": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-no-redundant-frag-depth": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-shader-no-reserved-identifiers": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-no-version-directive": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-prefer-small-integer-pow": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-shader-prefer-squared-distance-comparison": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/three-shader-require-compatible-uniform-values": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-require-fragment-output-on-all-paths": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-require-matching-uniforms": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-require-matching-varyings": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-require-position-on-all-paths": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-require-uniform-bindings": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-valid-global-initializers": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-shader-valid-uniform-definitions": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-texture-repeat-requires-wrapping": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-tsl-no-js-uniform-branch": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-valid-buffer-attribute-array-length": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-valid-buffer-attribute-item-size": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-valid-data-texture-data-length": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-valid-data-texture-dimensions": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-valid-fog-parameters": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-valid-gpu-computation-dimensions": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-valid-material-opacity": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-valid-orthographic-camera": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-valid-pbr-material-properties": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-valid-perspective-camera": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-valid-physical-material-properties": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-valid-raycaster-range": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-valid-shadow-map-size": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-valid-spot-light-properties": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/three-valid-texture-color-space": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-webgpu-no-high-precision-instancing": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-webgpu-no-legacy-effect-composer": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-webgpu-no-legacy-material-api": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/three-webgpu-require-init-before-sync-operation": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/unsafe-json-in-html": {
+      "severity": "warning",
+      "cost": 16
+    },
+    "react-doctor/untrusted-redirect-following": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/unused-dependency": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/unused-dev-dependency": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/unused-export": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/unused-file": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/unused-type": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/url-prefilled-privileged-action": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/use-lazy-motion": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/valtio-no-proxy-read-in-render": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/valtio-no-snapshot-in-callback": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-doctor/void-dom-elements-no-children": {
+      "severity": "warning",
+      "cost": 5
+    },
+    "react-doctor/waapi-animation-in-render": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/web-animation-offsets-valid": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/webgl-no-sync-readback-in-animation-loop": {
+      "severity": "warning",
+      "cost": 8
+    },
+    "react-doctor/webhook-signature-risk": {
+      "severity": "warning",
+      "cost": 33
+    },
+    "react-doctor/window-open-without-noopener": {
+      "severity": "warning",
+      "cost": 16
+    },
+    "react-doctor/zod-v4-no-deprecated-error-apis": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/zod-v4-no-deprecated-error-customization": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/zod-v4-no-deprecated-schema-apis": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/zod-v4-prefer-top-level-string-formats": {
+      "severity": "warning",
+      "cost": 3
+    },
+    "react-doctor/zustand-no-fresh-selector-result": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/zustand-no-get-during-initialization": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/zustand-no-mutating-state": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-doctor/zustand-no-whole-store-destructure": {
+      "severity": "warning",
+      "cost": 10
+    },
+    "react-hooks-js/component-hook-factories": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-hooks-js/error-boundaries": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-hooks-js/globals": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-hooks-js/hooks": {
+      "severity": "error",
+      "cost": 41
+    },
+    "react-hooks-js/immutability": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-hooks-js/incompatible-library": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-hooks-js/preserve-manual-memoization": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-hooks-js/purity": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-hooks-js/refs": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-hooks-js/set-state-in-effect": {
+      "severity": "warning",
+      "cost": 14
+    },
+    "react-hooks-js/set-state-in-render": {
+      "severity": "error",
+      "cost": 41
+    },
+    "react-hooks-js/static-components": {
+      "severity": "error",
+      "cost": 31
+    },
+    "react-hooks-js/todo": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-hooks-js/unsupported-syntax": {
+      "severity": "error",
+      "cost": 17
+    },
+    "react-hooks-js/use-memo": {
+      "severity": "error",
+      "cost": 21
+    },
+    "react-hooks-js/void-use-memo": {
+      "severity": "error",
+      "cost": 17
+    }
+  }
+}

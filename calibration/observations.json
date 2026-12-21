@@ -1,0 +1,2171 @@
+{
+  "source": "React Doctor score API (www.react.doctor/api/score), probed 2026-12-13 with react-doctor 0.9.23",
+  "note": "Each observation is a set of findings sent to the API and the score it returned. sourceFileCount null means none was sent.",
+  "observations": [
+    {
+      "name": "calibrate: real 14, fake paths",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-loading-flag-reset-outside-finally",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-loading-flag-reset-outside-finally",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/html-no-nested-interactive",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f4.tsx"
+        },
+        {
+          "rule": "react-doctor/prefer-tag-over-role",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f5.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f6.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f7.tsx"
+        },
+        {
+          "rule": "react-doctor/shadcn-icon-button-requires-label",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f8.tsx"
+        },
+        {
+          "rule": "react-doctor/shadcn-icon-button-requires-label",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f9.tsx"
+        },
+        {
+          "rule": "react-doctor/no-pass-data-to-parent",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/public-env-secret-name",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f11.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f12.tsx"
+        },
+        {
+          "rule": "react-doctor/no-set-state-after-await-in-effect",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f13.tsx"
+        }
+      ],
+      "score": 67,
+      "label": "Needs work"
+    },
+    {
+      "name": "calibrate: real 14 + sourceFileCount",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/no-loading-flag-reset-outside-finally",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-loading-flag-reset-outside-finally",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/html-no-nested-interactive",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f4.tsx"
+        },
+        {
+          "rule": "react-doctor/prefer-tag-over-role",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f5.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f6.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f7.tsx"
+        },
+        {
+          "rule": "react-doctor/shadcn-icon-button-requires-label",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f8.tsx"
+        },
+        {
+          "rule": "react-doctor/shadcn-icon-button-requires-label",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f9.tsx"
+        },
+        {
+          "rule": "react-doctor/no-pass-data-to-parent",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/public-env-secret-name",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f11.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f12.tsx"
+        },
+        {
+          "rule": "react-doctor/no-set-state-after-await-in-effect",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f13.tsx"
+        }
+      ],
+      "score": 61,
+      "label": "Needs work"
+    },
+    {
+      "name": "empty",
+      "sourceFileCount": null,
+      "findings": [],
+      "score": 100,
+      "label": "Great"
+    },
+    {
+      "name": "one idx",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 87,
+      "label": "Great"
+    },
+    {
+      "name": "one env",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/public-env-secret-name",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 67,
+      "label": "Needs work"
+    },
+    {
+      "name": "one trans",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 97,
+      "label": "Great"
+    },
+    {
+      "name": "one flag",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-loading-flag-reset-outside-finally",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 90,
+      "label": "Great"
+    },
+    {
+      "name": "one todo",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 83,
+      "label": "Needs work"
+    },
+    {
+      "name": "idx x2, distinct files",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 83,
+      "label": "Needs work"
+    },
+    {
+      "name": "idx x3, distinct files",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f2.tsx"
+        }
+      ],
+      "score": 81,
+      "label": "Needs work"
+    },
+    {
+      "name": "idx x5, distinct files",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f4.tsx"
+        }
+      ],
+      "score": 79,
+      "label": "Needs work"
+    },
+    {
+      "name": "idx x10, distinct files",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f4.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f5.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f6.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f7.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f8.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f9.tsx"
+        }
+      ],
+      "score": 77,
+      "label": "Needs work"
+    },
+    {
+      "name": "idx x20, distinct files",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f4.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f5.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f6.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f7.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f8.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f9.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f11.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f12.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f13.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f14.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f15.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f16.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f17.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f18.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f19.tsx"
+        }
+      ],
+      "score": 75,
+      "label": "Needs work"
+    },
+    {
+      "name": "idx x5, same file",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/same.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/same.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/same.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/same.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/same.tsx"
+        }
+      ],
+      "score": 79,
+      "label": "Needs work"
+    },
+    {
+      "name": "trans x5, distinct files",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f4.tsx"
+        }
+      ],
+      "score": 94,
+      "label": "Great"
+    },
+    {
+      "name": "todo x5, distinct files",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f4.tsx"
+        }
+      ],
+      "score": 77,
+      "label": "Needs work"
+    },
+    {
+      "name": "idx + env",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/public-env-secret-name",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 72,
+      "label": "Needs work"
+    },
+    {
+      "name": "idx + trans",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 88,
+      "label": "Great"
+    },
+    {
+      "name": "trans + flag",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-loading-flag-reset-outside-finally",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 90,
+      "label": "Great"
+    },
+    {
+      "name": "idx + env + trans",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/public-env-secret-name",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f2.tsx"
+        }
+      ],
+      "score": 71,
+      "label": "Needs work"
+    },
+    {
+      "name": "all 5 rules once",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/public-env-secret-name",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-loading-flag-reset-outside-finally",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f4.tsx"
+        }
+      ],
+      "score": 70,
+      "label": "Needs work"
+    },
+    {
+      "name": "idx as error",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "error",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 81,
+      "label": "Needs work"
+    },
+    {
+      "name": "trans as error",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 83,
+      "label": "Needs work"
+    },
+    {
+      "name": "one idx + sourceFileCount 10",
+      "sourceFileCount": 10,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 75,
+      "label": "Needs work"
+    },
+    {
+      "name": "one idx + sourceFileCount 1000",
+      "sourceFileCount": 1000,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 91,
+      "label": "Great"
+    },
+    {
+      "name": "remaining 6 real, sfc 148",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/html-no-nested-interactive",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/prefer-tag-over-role",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f4.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f5.tsx"
+        }
+      ],
+      "score": 78,
+      "label": "Needs work"
+    },
+    {
+      "name": "repeat: idx + env",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/public-env-secret-name",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 72,
+      "label": "Needs work"
+    },
+    {
+      "name": "one idx, sfc 1",
+      "sourceFileCount": 1,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 75,
+      "label": "Needs work"
+    },
+    {
+      "name": "one idx, sfc 50",
+      "sourceFileCount": 50,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 75,
+      "label": "Needs work"
+    },
+    {
+      "name": "one idx, sfc 148",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 84,
+      "label": "Needs work"
+    },
+    {
+      "name": "one idx, sfc 500",
+      "sourceFileCount": 500,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 90,
+      "label": "Great"
+    },
+    {
+      "name": "one idx, sfc 5000",
+      "sourceFileCount": 5000,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 93,
+      "label": "Great"
+    },
+    {
+      "name": "idx x10, sfc 1000",
+      "sourceFileCount": 1000,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f4.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f5.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f6.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f7.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f8.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f9.tsx"
+        }
+      ],
+      "score": 87,
+      "label": "Great"
+    },
+    {
+      "name": "remaining real, sfc 1000",
+      "sourceFileCount": 1000,
+      "findings": [
+        {
+          "rule": "react-doctor/html-no-nested-interactive",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/prefer-tag-over-role",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f4.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f5.tsx"
+        }
+      ],
+      "score": 84,
+      "label": "Needs work"
+    },
+    {
+      "name": "category Security, before",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/public-env-secret-name",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f0.tsx"
+        }
+      ],
+      "score": 60,
+      "label": "Needs work"
+    },
+    {
+      "name": "category Accessibility, before",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/html-no-nested-interactive",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/prefer-tag-over-role",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/shadcn-icon-button-requires-label",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/shadcn-icon-button-requires-label",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f3.tsx"
+        }
+      ],
+      "score": 85,
+      "label": "Great"
+    },
+    {
+      "name": "category Performance, before",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 82,
+      "label": "Needs work"
+    },
+    {
+      "name": "category Bugs, before",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/no-loading-flag-reset-outside-finally",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-loading-flag-reset-outside-finally",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f2.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f3.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f4.tsx"
+        },
+        {
+          "rule": "react-doctor/no-pass-data-to-parent",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f5.tsx"
+        },
+        {
+          "rule": "react-doctor/no-set-state-after-await-in-effect",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f6.tsx"
+        }
+      ],
+      "score": 75,
+      "label": "Needs work"
+    },
+    {
+      "name": "category Accessibility, after",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/html-no-nested-interactive",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/prefer-tag-over-role",
+          "severity": "warning",
+          "category": "Accessibility",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 88,
+      "label": "Great"
+    },
+    {
+      "name": "category Performance, after",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/no-transition-all",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-hooks-js/todo",
+          "severity": "error",
+          "category": "Performance",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 82,
+      "label": "Needs work"
+    },
+    {
+      "name": "category Bugs, after",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-array-index-as-key",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 79,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 3 + Bugs 5",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/expo-no-non-inlined-env",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/activity-wraps-effect-heavy-subtree",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 90,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs 3 + Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/expo-no-non-inlined-env",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 90,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs 3 + Bugs 14",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/expo-no-non-inlined-env",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/checked-requires-onchange-or-readonly",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 88,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs 3 + Bugs 22",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/expo-no-non-inlined-env",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 81,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 5 + Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/activity-wraps-effect-heavy-subtree",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 87,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs 5 + Bugs 14",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/activity-wraps-effect-heavy-subtree",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/checked-requires-onchange-or-readonly",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 87,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs 5 + Bugs 22",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/activity-wraps-effect-heavy-subtree",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 76,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 10 + Bugs 14",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/checked-requires-onchange-or-readonly",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 86,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs 10 + Bugs 22",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 76,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 14 + Bugs 22",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/checked-requires-onchange-or-readonly",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 79,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 3 + Performance 3",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/expo-no-non-inlined-env",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/advanced-event-handler-refs",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 92,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs 10 + Performance 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/async-await-in-loop",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 89,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Performance 3 + Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/advanced-event-handler-refs",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 90,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs 14 + Security 14",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/checked-requires-onchange-or-readonly",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-danger",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 80,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 22 + Security 22",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/artifact-baas-authority-surface",
+          "severity": "warning",
+          "category": "Security",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 76,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: 2 distinct Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/class-component-missing-component-will-unmount-teardown",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 87,
+      "label": "Great"
+    },
+    {
+      "name": "mix: 3 distinct Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/class-component-missing-component-will-unmount-teardown",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/debounce-no-cleanup",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        }
+      ],
+      "score": 84,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: 4 distinct Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/class-component-missing-component-will-unmount-teardown",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/debounce-no-cleanup",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        },
+        {
+          "rule": "react-doctor/effect-raf-loop-needs-cancel",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f30.tsx"
+        }
+      ],
+      "score": 81,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: 6 distinct Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/class-component-missing-component-will-unmount-teardown",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/debounce-no-cleanup",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        },
+        {
+          "rule": "react-doctor/effect-raf-loop-needs-cancel",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f30.tsx"
+        },
+        {
+          "rule": "react-doctor/form-control-requires-name",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f40.tsx"
+        },
+        {
+          "rule": "react-doctor/forwarded-set-state-in-effect",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f50.tsx"
+        }
+      ],
+      "score": 76,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: 10 distinct Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/class-component-missing-component-will-unmount-teardown",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/debounce-no-cleanup",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        },
+        {
+          "rule": "react-doctor/effect-raf-loop-needs-cancel",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f30.tsx"
+        },
+        {
+          "rule": "react-doctor/form-control-requires-name",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f40.tsx"
+        },
+        {
+          "rule": "react-doctor/forwarded-set-state-in-effect",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f50.tsx"
+        },
+        {
+          "rule": "react-doctor/hook-import-rename-loses-use-prefix",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f60.tsx"
+        },
+        {
+          "rule": "react-doctor/html-label-has-single-control",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f70.tsx"
+        },
+        {
+          "rule": "react-doctor/html-no-nested-form",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f80.tsx"
+        },
+        {
+          "rule": "react-doctor/ink-no-multiple-static",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f90.tsx"
+        }
+      ],
+      "score": 69,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: 2 distinct 10, Bugs/Performance alternating",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/async-await-in-loop",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 89,
+      "label": "Great"
+    },
+    {
+      "name": "mix: 4 distinct 10, Bugs/Performance alternating",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/async-await-in-loop",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/class-component-missing-component-will-unmount-teardown",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        },
+        {
+          "rule": "react-doctor/async-parallel",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f30.tsx"
+        }
+      ],
+      "score": 85,
+      "label": "Great"
+    },
+    {
+      "name": "mix: 6 distinct 10, Bugs/Performance alternating",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/async-await-in-loop",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/class-component-missing-component-will-unmount-teardown",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        },
+        {
+          "rule": "react-doctor/async-parallel",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f30.tsx"
+        },
+        {
+          "rule": "react-doctor/debounce-no-cleanup",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f40.tsx"
+        },
+        {
+          "rule": "react-doctor/client-passive-event-listeners",
+          "severity": "warning",
+          "category": "Performance",
+          "file": "src/f50.tsx"
+        }
+      ],
+      "score": 81,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: 2 distinct Bugs 3",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/expo-no-non-inlined-env",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/nextjs-inline-script-missing-id",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 92,
+      "label": "Great"
+    },
+    {
+      "name": "mix: 4 distinct Bugs 3",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/expo-no-non-inlined-env",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/nextjs-inline-script-missing-id",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/nextjs-no-client-fetch-for-server-data",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        },
+        {
+          "rule": "react-doctor/nextjs-no-css-link",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f30.tsx"
+        }
+      ],
+      "score": 89,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs error 17 + Bugs 3",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/effect-listener-cleanup-mismatch",
+          "severity": "error",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/expo-no-non-inlined-env",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 83,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs error 17 + Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/effect-listener-cleanup-mismatch",
+          "severity": "error",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 83,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs error 17 + Bugs 22",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/effect-listener-cleanup-mismatch",
+          "severity": "error",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 73,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: 2 distinct Bugs error 17",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/effect-listener-cleanup-mismatch",
+          "severity": "error",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/effect-listener-cleanup-reference-mismatch",
+          "severity": "error",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 79,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs error 31 + Bugs 10",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/effect-needs-cleanup",
+          "severity": "error",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 67,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs error 17 x2 same rule",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/effect-listener-cleanup-mismatch",
+          "severity": "error",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/effect-listener-cleanup-mismatch",
+          "severity": "error",
+          "category": "Bugs",
+          "file": "src/f1.tsx"
+        }
+      ],
+      "score": 81,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 3 + 10 + 22",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/expo-no-non-inlined-env",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        }
+      ],
+      "score": 79,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 5 + 10 + 14",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/activity-wraps-effect-heavy-subtree",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/checked-requires-onchange-or-readonly",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        }
+      ],
+      "score": 85,
+      "label": "Great"
+    },
+    {
+      "name": "mix: Bugs 10 + 14 + 22",
+      "sourceFileCount": null,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/checked-requires-onchange-or-readonly",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        }
+      ],
+      "score": 77,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 10 + Bugs 22, 148 files",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 71,
+      "label": "Needs work"
+    },
+    {
+      "name": "mix: Bugs 10 + Bugs 22, 1000 files",
+      "sourceFileCount": 1000,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/no-direct-state-mutation",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        }
+      ],
+      "score": 85,
+      "label": "Great"
+    },
+    {
+      "name": "mix: 4 distinct Bugs 10, 148 files",
+      "sourceFileCount": 148,
+      "findings": [
+        {
+          "rule": "react-doctor/base-ui-tabs-tab-requires-list",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f0.tsx"
+        },
+        {
+          "rule": "react-doctor/class-component-missing-component-will-unmount-teardown",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f10.tsx"
+        },
+        {
+          "rule": "react-doctor/debounce-no-cleanup",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f20.tsx"
+        },
+        {
+          "rule": "react-doctor/effect-raf-loop-needs-cancel",
+          "severity": "warning",
+          "category": "Bugs",
+          "file": "src/f30.tsx"
+        }
+      ],
+      "score": 76,
+      "label": "Needs work"
+    }
+  ]
+}
